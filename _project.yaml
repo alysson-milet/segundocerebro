@@ -1,0 +1,11 @@
+id: foundersos
+name: FoundersOS
+type: tool
+status: active
+workflows: []
+docs:
+  - README.md
+  - NOTICE
+outputs:
+  - server.js (workspace-graph engine, http://127.0.0.1:5210)
+  - brain.js (recall/store CLI)
